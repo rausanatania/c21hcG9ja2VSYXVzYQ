@@ -12,32 +12,32 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Rausa =====
-[1]Rausa       |15:00:22 | 16-12-2026| login OK @rausanatania | score=4650 rank=991
-[1]Rausa       |15:00:22 | 16-12-2026| serverTime=2026-12-16T15:00:22.000Z local=2026-12-16T15:00:22.984Z
+[1]Rausa       |10:44:05 | 17-12-2026| login OK @rausanatania | score=4660 rank=986
+[1]Rausa       |10:44:05 | 17-12-2026| serverTime=2026-12-17T10:44:04.000Z local=2026-12-17T10:44:05.302Z
 --> [1]Rausa menjalankan: Claim Daily
-[1]Rausa       |15:00:27 | 16-12-2026| daily: OK +10 poin score=4660
+[1]Rausa       |10:44:06 | 17-12-2026| daily: sudah klaim (already=true) score=4660
 --> [1]Rausa menjalankan: Auto All Tasks (0 pending)
-[1]Rausa       |15:00:27 | 16-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Rausa       |10:44:06 | 17-12-2026| mode auto: verify 0 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
 --> [1]Rausa menjalankan: Watch Anime
-[1]Rausa       |15:00:27 | 16-12-2026| watch: semua video sudah completed
+[1]Rausa       |10:44:06 | 17-12-2026| watch: semua video sudah completed
 --> [1]Rausa menjalankan: Read Article
-[1]Rausa       |15:00:28 | 16-12-2026| news: 38/38 artikel selesai dibaca
-[1]Rausa       |15:00:30 | 16-12-2026| mint eligibility: {"userId":"1918726062810574848","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rausanatania","status":"submitted","revision":"38795980-a3d5-47b8-b015-16437d2f9
-[1]Rausa       |15:00:30 | 16-12-2026| news: semua artikel sudah dibaca
+[1]Rausa       |10:44:07 | 17-12-2026| news: 38/38 artikel selesai dibaca
+[1]Rausa       |10:44:07 | 17-12-2026| mint eligibility: {"userId":"1918726062810574848","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rausanatania","status":"submitted","revision":"38795980-a3d5-47b8-b015-16437d2f9
+[1]Rausa       |10:44:07 | 17-12-2026| news: semua artikel sudah dibaca
 --> [1]Rausa menjalankan: Quiz Anime
 --> [1]Rausa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Rausa       |15:00:32 | 16-12-2026| music: kedua misi sudah tercapai, stop
-[1]Rausa       |15:00:33 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Rausa       |15:00:33 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Rausa       |15:00:33 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Rausa       |10:44:08 | 17-12-2026| music: kedua misi sudah tercapai, stop
+[1]Rausa       |10:44:08 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Rausa       |10:44:08 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Rausa       |10:44:08 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Rausa menjalankan: Claim Missions
-[1]Rausa       |15:00:33 | 16-12-2026| mission music-listens-10: sudah diklaim
-[1]Rausa       |15:00:33 | 16-12-2026| mission music-minutes-30: sudah diklaim
-[1]Rausa       |15:00:33 | 16-12-2026| mission anime-completed-3: sudah diklaim
+[1]Rausa       |10:44:09 | 17-12-2026| mission music-listens-10: sudah diklaim
+[1]Rausa       |10:44:09 | 17-12-2026| mission music-minutes-30: sudah diklaim
+[1]Rausa       |10:44:09 | 17-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Rausa menjalankan: Check Eligibility
 
 --- eligibility [1]Rausa ---
-  @rausanatania | score=4650 rank=991
+  @rausanatania | score=4660 rank=986
   tasks    [####################] 2/2
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -49,17 +49,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Rausa menjalankan: Read Manga
-[1]Rausa       |15:00:37 | 16-12-2026| manga: 0/13 chapter belum completed
+[1]Rausa       |10:44:11 | 17-12-2026| manga: 0/13 chapter belum completed
 --> [1]Rausa menjalankan: Get Gift
-[1]Rausa       |15:00:42 | 16-12-2026| gift: 3/12 belum diterima
-[1]Rausa       |15:00:45 | 16-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Rausa       |15:00:48 | 16-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Rausa       |15:00:51 | 16-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rausa       |10:44:12 | 17-12-2026| gift: 3/12 belum diterima
+[1]Rausa       |10:44:12 | 17-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rausa       |10:44:15 | 17-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rausa       |10:44:17 | 17-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Rausa menjalankan: Setup Profile
-[1]Rausa       |15:00:54 | 16-12-2026| profile: bio="https://x.com/rausanatania" fav=yuki rewardAt=1791693932
-[1]Rausa       |15:00:54 | 16-12-2026| profile: bonus sudah diklaim, skip
+[1]Rausa       |10:44:20 | 17-12-2026| profile: bio="https://x.com/rausanatania" fav=yuki rewardAt=1791693932
+[1]Rausa       |10:44:20 | 17-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Rausa menjalankan: Bind Wallet
-[1]Rausa       |15:00:55 | 16-12-2026| wallet: sudah terikat H5P1nC1okj... (solana)
+[1]Rausa       |10:44:20 | 17-12-2026| wallet: sudah terikat H5P1nC1okj... (solana)
 
 == RINGKASAN ==
-- Rausa: daily=claimed | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Rausa: daily=already | tasks OK 0/0 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
