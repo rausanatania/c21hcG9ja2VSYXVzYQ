@@ -12,39 +12,45 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Rausa =====
-[1]Rausa       |13:25:34 | 29-12-2026| login OK @rausanatania | score=5080 rank=831
-[1]Rausa       |13:25:34 | 29-12-2026| serverTime=2026-12-29T13:25:34.000Z local=2026-12-29T13:25:34.951Z
+[1]Rausa       |12:40:47 | 30-12-2026| login OK @rausanatania | score=5120 rank=832
+[1]Rausa       |12:40:47 | 30-12-2026| serverTime=2026-12-30T12:40:46.000Z local=2026-12-30T12:40:47.006Z
 --> [1]Rausa menjalankan: Claim Daily
-[1]Rausa       |13:25:36 | 29-12-2026| daily: OK +10 poin score=5090
---> [1]Rausa menjalankan: Auto All Tasks (3 pending)
-[1]Rausa       |13:25:37 | 29-12-2026| [1/3] 6c65a8ab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213785869551422 | proof=https://x.com/rausanatania/status/2137902518485394211
-[1]Rausa       |13:25:37 | 29-12-2026| delay 10s...
-[1]Rausa       |13:25:48 | 29-12-2026| [2/3] cb02dbc1 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213785869551422 | proof=https://x.com/rausanatania/status/2137902460048181366
-[1]Rausa       |13:25:48 | 29-12-2026| delay 10s...
-[1]Rausa       |13:26:00 | 29-12-2026| [3/3] ba87bd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213785869551422 | proof=https://x.com/rausanatania/status/2137902671123380289
-[1]Rausa       |13:26:00 | 29-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Rausa       |13:26:01 | 29-12-2026| [1/1] 6c65a8ab (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"6c65a8ab-4a96-469e-85c9-4aa011f59776","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2137858695514227 | proof=https://x.com/rausanatania/status/2137902484401873010
+[1]Rausa       |12:40:48 | 30-12-2026| daily: OK +10 poin score=5130
+--> [1]Rausa menjalankan: Auto All Tasks (6 pending)
+[1]Rausa       |12:40:49 | 30-12-2026| [1/6] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"59c1ef2b-8fcc-40dc-9b1a-6568afae66c9","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213825318299227 | proof=https://x.com/rausanatania/status/2138253585109821833
+[1]Rausa       |12:40:49 | 30-12-2026| delay 10s...
+[1]Rausa       |12:41:00 | 30-12-2026| [2/6] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"59c1ef2b-8fcc-40dc-9b1a-6568afae66c9","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213825318299227 | proof=https://x.com/rausanatania/status/2138253627350473030
+[1]Rausa       |12:41:00 | 30-12-2026| delay 10s...
+[1]Rausa       |12:41:11 | 30-12-2026| [3/6] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"59c1ef2b-8fcc-40dc-9b1a-6568afae66c9","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213825318299227 | proof=https://x.com/rausanatania/status/2138253725494800893
+[1]Rausa       |12:41:11 | 30-12-2026| delay 10s...
+[1]Rausa       |12:41:23 | 30-12-2026| [4/6] b95dcff5 (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"59c1ef2b-8fcc-40dc-9b1a-6568afae66c9","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213825318299227
+[1]Rausa       |12:41:23 | 30-12-2026| delay 10s...
+[1]Rausa       |12:41:34 | 30-12-2026| [5/6] 6ad47d7e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"59c1ef2b-8fcc-40dc-9b1a-6568afae66c9","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213825318299227 | proof=https://x.com/rausanatania/status/2138253702220787031
+[1]Rausa       |12:41:34 | 30-12-2026| delay 10s...
+[1]Rausa       |12:41:45 | 30-12-2026| [6/6] a6aa50c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"59c1ef2b-8fcc-40dc-9b1a-6568afae66c9","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213825318299227 | proof=https://x.com/rausanatania/status/2138253942080000648
+[1]Rausa       |12:41:45 | 30-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Rausa       |12:41:46 | 30-12-2026| [1/1] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"59c1ef2b-8fcc-40dc-9b1a-6568afae66c9","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138253182992273 | proof=https://x.com/rausanatania/status/2138253911492883196
 --> [1]Rausa menjalankan: Watch Anime
-[1]Rausa       |13:26:01 | 29-12-2026| watch: semua video sudah completed
+[1]Rausa       |12:41:47 | 30-12-2026| watch: semua video sudah completed
 --> [1]Rausa menjalankan: Read Article
-[1]Rausa       |13:26:02 | 29-12-2026| news: 38/38 artikel selesai dibaca
-[1]Rausa       |13:26:03 | 29-12-2026| mint eligibility: {"userId":"1918726062810574848","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rausanatania","status":"submitted","revision":"38795980-a3d5-47b8-b015-16437d2f9
-[1]Rausa       |13:26:03 | 29-12-2026| news: semua artikel sudah dibaca
+[1]Rausa       |12:41:48 | 30-12-2026| news: 38/38 artikel selesai dibaca
+[1]Rausa       |12:41:49 | 30-12-2026| mint eligibility: {"userId":"1918726062810574848","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@rausanatania","status":"submitted","revision":"38795980-a3d5-47b8-b015-16437d2f9
+[1]Rausa       |12:41:49 | 30-12-2026| news: semua artikel sudah dibaca
 --> [1]Rausa menjalankan: Quiz Anime
 --> [1]Rausa menjalankan: Music Missions (realtime, bisa lama!)
-[1]Rausa       |13:26:04 | 29-12-2026| music: kedua misi sudah tercapai, stop
-[1]Rausa       |13:26:04 | 29-12-2026| mission music-listens-10: sudah diklaim
-[1]Rausa       |13:26:04 | 29-12-2026| mission music-minutes-30: sudah diklaim
-[1]Rausa       |13:26:04 | 29-12-2026| mission anime-completed-3: sudah diklaim
+[1]Rausa       |12:41:50 | 30-12-2026| music: kedua misi sudah tercapai, stop
+[1]Rausa       |12:41:50 | 30-12-2026| mission music-listens-10: sudah diklaim
+[1]Rausa       |12:41:50 | 30-12-2026| mission music-minutes-30: sudah diklaim
+[1]Rausa       |12:41:50 | 30-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Rausa menjalankan: Claim Missions
-[1]Rausa       |13:26:04 | 29-12-2026| mission music-listens-10: sudah diklaim
-[1]Rausa       |13:26:04 | 29-12-2026| mission music-minutes-30: sudah diklaim
-[1]Rausa       |13:26:04 | 29-12-2026| mission anime-completed-3: sudah diklaim
+[1]Rausa       |12:41:50 | 30-12-2026| mission music-listens-10: sudah diklaim
+[1]Rausa       |12:41:50 | 30-12-2026| mission music-minutes-30: sudah diklaim
+[1]Rausa       |12:41:50 | 30-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Rausa menjalankan: Check Eligibility
 
 --- eligibility [1]Rausa ---
-  @rausanatania | score=5080 rank=831
-  tasks    [#############-------] 5/8
+  @rausanatania | score=5120 rank=832
+  tasks    [#####---------------] 2/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -55,17 +61,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Rausa menjalankan: Read Manga
-[1]Rausa       |13:26:06 | 29-12-2026| manga: 0/13 chapter belum completed
+[1]Rausa       |12:41:52 | 30-12-2026| manga: 0/13 chapter belum completed
 --> [1]Rausa menjalankan: Get Gift
-[1]Rausa       |13:26:07 | 29-12-2026| gift: 3/12 belum diterima
-[1]Rausa       |13:26:08 | 29-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Rausa       |13:26:10 | 29-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Rausa       |13:26:13 | 29-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rausa       |12:41:54 | 30-12-2026| gift: 3/12 belum diterima
+[1]Rausa       |12:41:54 | 30-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rausa       |12:41:56 | 30-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Rausa       |12:41:59 | 30-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Rausa menjalankan: Setup Profile
-[1]Rausa       |13:26:15 | 29-12-2026| profile: bio="https://x.com/rausanatania" fav=yuki rewardAt=1791693932
-[1]Rausa       |13:26:15 | 29-12-2026| profile: bonus sudah diklaim, skip
+[1]Rausa       |12:42:01 | 30-12-2026| profile: bio="https://x.com/rausanatania" fav=yuki rewardAt=1791693932
+[1]Rausa       |12:42:01 | 30-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Rausa menjalankan: Bind Wallet
-[1]Rausa       |13:26:15 | 29-12-2026| wallet: sudah terikat H5P1nC1okj... (solana)
+[1]Rausa       |12:42:02 | 30-12-2026| wallet: sudah terikat H5P1nC1okj... (solana)
 
 == RINGKASAN ==
-- Rausa: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Rausa: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
